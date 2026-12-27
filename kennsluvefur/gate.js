@@ -43,28 +43,22 @@ const I18N = {
     sourcesEmpty: 'Engar heimildir skráðar enn þegar.',
     notFound: '<h1>Námsefnið fannst ekki</h1><p>Vinsamlegast endurhlaða síðunni. Ef vandamálið heldur áfram skaltu hafa samband við ökukennarann.</p>',
     cryptoError: 'Vafrinn leyfir ekki innskráningu hér. Opnaðu vefinn á netinu eða á localhost.',
-    examIntro: 'Þetta próf hefur 40 spurningar úr öllu námsefninu — umferðarmerkjum, undirbúningsspurningum b-réttinda, munnlegu prófi, verkefnum og ýmsum spurningum. Spurningarnar koma af handahófi og breytast í hvert sinn sem þú tekur prófið. Skrifaðu svarið í reitinn (eða notaðu hljóðnemann) og haltu áfram. Þegar öllum spurningum er svarað birtist einkunn á skalanum 0–10 ásamt yfirliti yfir svörin.',
+    examIntro: 'Þetta próf hefur {total} spurningar úr námsefninu — umferðarmerkjum, undirbúningsspurningum b-réttinda, munnlegu prófi og ýmsum spurningum. Spurningarnar koma af handahófi og breytast í hvert sinn sem þú tekur prófið. Hver spurning hefur valmöguleika: annaðhvort „Rétt“ og „Rangt“ eða A, B og C. Veldu svar og haltu áfram; þegar öllum spurningum er svarað birtist einkunn á skalanum 0–10 og yfirlit yfir svörin.',
     examStart: 'Byrja prófið',
     examProgress: 'Spurning {n} af {total}',
-    examAnswerLabel: 'Svarið þitt',
-    examAnswerPlaceholder: 'Skrifaðu svarið hér …',
-    examDictate: 'Tala inn',
-    examDictateStop: 'Stöðva upptöku',
-    examDictateUnsupported: 'Talinnlestur er ekki í boði í þessum vafra — skrifaðu svarið.',
+    examTrueFalsePrompt: 'Rétt eða rangt?',
+    examTrue: 'Rétt',
+    examFalse: 'Rangt',
     examNext: 'Áfram →',
     examFinish: 'Sjá einkunn',
-    examResultTitle: 'Niðurstaða',
-    examGradeLabel: 'Einkunn',
     examOfTen: 'af 10',
     examCorrectOf: '{correct} af {total} rétt',
     examCorrect: 'Rétt',
-    examPartial: 'Að hluta',
     examWrong: 'Rangt',
     examYourAnswer: 'Þitt svar',
-    examModelAnswer: 'Fyrirmyndarsvar',
+    examCorrectAnswer: 'Rétt svar',
     examNoAnswer: 'Svaraði ekki',
     examNew: 'Taka nýtt próf',
-    examNote: 'Matið er sjálfvirkt og byggir á lykilorðum í svarinu, svo það getur verið gróft. Berðu alltaf saman við fyrirmyndarsvarið.',
     examNoQuestions: 'Spurningarnar fundust ekki. Vinsamlegast endurhlaða síðunni.',
     toggleLabel: 'English'
   },
@@ -102,28 +96,22 @@ const I18N = {
     sourcesEmpty: 'No sources added yet.',
     notFound: '<h1>The material could not be loaded</h1><p>Please reload the page. If the problem continues, contact your instructor.</p>',
     cryptoError: 'Your browser does not allow signing in here. Open the site online or on localhost.',
-    examIntro: 'This test has 40 questions from all the material — road signs, B-licence preparation questions, preparation for the oral test, assignments and miscellaneous questions. The questions are drawn at random and change each time you take the test. Write your answer in the box (or use the microphone) and continue. When every question has been answered you get a grade from 0 to 10 and a summary of the answers.',
+    examIntro: 'This test has {total} questions from the study material — road signs, B-licence preparation questions, preparation for the oral test and miscellaneous questions. The questions are drawn at random and change each time you take the test. Every question has answer options: either “True” and “False”, or A, B and C. Choose an answer and continue; when every question has been answered you get a grade from 0 to 10 and a summary of the answers.',
     examStart: 'Start the test',
     examProgress: 'Question {n} of {total}',
-    examAnswerLabel: 'Your answer',
-    examAnswerPlaceholder: 'Write your answer here …',
-    examDictate: 'Dictate',
-    examDictateStop: 'Stop recording',
-    examDictateUnsupported: 'Speech input is not available in this browser — type your answer.',
+    examTrueFalsePrompt: 'True or false?',
+    examTrue: 'True',
+    examFalse: 'False',
     examNext: 'Next →',
     examFinish: 'See grade',
-    examResultTitle: 'Result',
-    examGradeLabel: 'Grade',
     examOfTen: 'out of 10',
     examCorrectOf: '{correct} of {total} correct',
     examCorrect: 'Correct',
-    examPartial: 'Partly',
     examWrong: 'Wrong',
     examYourAnswer: 'Your answer',
-    examModelAnswer: 'Model answer',
+    examCorrectAnswer: 'Correct answer',
     examNoAnswer: 'Not answered',
     examNew: 'Take a new test',
-    examNote: 'The marking is automatic and based on keywords in the answer, so it can be rough. Always compare with the model answer.',
     examNoQuestions: 'The questions could not be loaded. Please reload the page.',
     toggleLabel: 'Íslenska'
   }
@@ -206,7 +194,6 @@ document.addEventListener('DOMContentLoaded', function () {
   let cardIndex = 0;
   let cardFlipped = false;
   let exam = null;
-  let recognition = null;
 
   applyLang();
 
@@ -427,7 +414,6 @@ document.addEventListener('DOMContentLoaded', function () {
     setActive(page.id);
 
     if (window.ReadAloud) window.ReadAloud.stop();
-    stopDictation();
     cards = null;
     cardIndex = 0;
     cardFlipped = false;
@@ -736,22 +722,7 @@ document.addEventListener('DOMContentLoaded', function () {
         '</li>';
       }).join('') + '</ul>';
   }
-
   /* ---------- Æfingapróf ---------- */
-
-  const EXAM_STOPWORDS = new Set((
-    'og ad er sem til med vid um tha thad hann hun thau theim their theira ekki en svo af fra fyrir eda se vera ' +
-    'hefur hafa hafdi tharf skal ma eftir yfir undir milli thvi thess thessu thessum thessa thetta thessari sinn sina ' +
-    'sinu sin hver hvad hvernig hvenaer hvers hvar hverju gera gert gerir getur geta kemur koma fer fara var voru mun ' +
-    'eg thu alltaf adeins bara mjog mikid eitthvad nokkur nokkrir sumir annad annar onnur hins vegna samkvaemt thegar ' +
-    'ef lika heldur fram upp nidur ut inn gegn medan adur sidan nuna sidar fyrr fyrst baedi hvort hvor hvert hverjum ' +
-    'hversu nema thessvegna thar hja utan innan ofan nedan mikil mikill mikid sma stor allt oll ollum allra ' +
-    'the the and for with that this these those from into onto over under about above below after before between ' +
-    'during through while when where which what who whom whose why how your yours you are was were been being has ' +
-    'have had does did doing done will would shall should can could may might must not but also than then them they ' +
-    'their there here its is am be an of to in on at by as or if so no yes any all some more most such only very ' +
-    'just each every other another'
-  ).split(' '));
 
   function shuffleList(list) {
     for (let i = list.length - 1; i > 0; i--) {
@@ -763,6 +734,148 @@ document.addEventListener('DOMContentLoaded', function () {
     return list;
   }
 
+  function foldText(value) {
+    return String(value || '')
+      .toLowerCase()
+      .replace(/á/g, 'a').replace(/é/g, 'e').replace(/í/g, 'i').replace(/ó/g, 'o')
+      .replace(/ú/g, 'u').replace(/ý/g, 'y').replace(/þ/g, 'th').replace(/æ/g, 'ae')
+      .replace(/ö/g, 'o').replace(/ð/g, 'd')
+      .replace(/[^a-z0-9]+/g, ' ')
+      .trim();
+  }
+
+  function examCardKind(card) {
+    const answer = foldText(card.a);
+    if (answer === 'rett' || answer === 'rangt' || answer === 'true' || answer === 'false') return 'truefalse';
+    if (String(card.q || '').indexOf(' · ') !== -1) return 'choice';
+    if (card.image && (/^Hvaða umferðarmerki/i.test(card.q || '') || /^Which road sign/i.test(card.q || ''))) return 'sign';
+    return 'open';
+  }
+
+  function examSignParts(card) {
+    const answer = String(card.a || '').trim();
+    const parts = answer.match(/^\s*[0-9][0-9A-Za-z]*(?:\.[0-9A-Za-z]+)*\s+([\s\S]+)$/);
+    const rest = parts ? parts[1] : answer;
+    const name = rest.split('.')[0].trim();
+    const explain = rest.slice(name.length).replace(/^[.\s]+/, '').trim();
+    return { name: name, explain: explain };
+  }
+
+  function examDistractors(pool, card, textOf, correctText, count) {
+    const near = [];
+    const far = [];
+    pool.forEach(function (c) {
+      if (c === card) return;
+      if (Math.abs(c.index - card.index) <= 25) near.push(c);
+      else far.push(c);
+    });
+    shuffleList(near);
+    shuffleList(far);
+
+    const seen = {};
+    seen[foldText(correctText)] = true;
+    const out = [];
+
+    near.concat(far).forEach(function (c) {
+      if (out.length >= count) return;
+      const text = String(textOf(c) || '').trim();
+      const key = foldText(text);
+      if (!text || seen[key]) return;
+      seen[key] = true;
+      out.push(text);
+    });
+    return out;
+  }
+
+  function buildExamQuestion(card, pool) {
+    const kind = examCardKind(card);
+
+    if (kind === 'truefalse') {
+      const folded = foldText(card.a);
+      const isTrue = folded === 'rett' || folded === 'true';
+      const statement = String(card.q || '')
+        .replace(/^\s*(Rétt eða rangt\?|True or false\?)\s*/i, '')
+        .trim();
+      return {
+        q: statement,
+        prompt: t('examTrueFalsePrompt'),
+        image: card.image || null,
+        letters: null,
+        options: [t('examTrue'), t('examFalse')],
+        correct: isTrue ? 0 : 1,
+        explain: ''
+      };
+    }
+
+    if (kind === 'choice') {
+      const parts = String(card.q || '').split(' · ');
+      const stem = parts.shift().trim();
+      const options = parts.map(function (part) {
+        return part.replace(/^\s*[A-D]\)\s*/, '').trim();
+      }).filter(function (text) { return !!text; });
+      const letter = String(card.a || '').trim().charAt(0).toUpperCase();
+      const correct = 'ABCD'.indexOf(letter);
+      if (options.length < 2 || correct < 0 || correct >= options.length) return null;
+      return {
+        q: stem,
+        prompt: '',
+        image: card.image || null,
+        letters: options.map(function (option, i) { return 'ABCD'.charAt(i); }),
+        options: options,
+        correct: correct,
+        explain: ''
+      };
+    }
+
+    if (kind === 'sign') {
+      const sign = examSignParts(card);
+      if (!sign.name) return null;
+      const wrong = examDistractors(pool, card, function (c) { return examSignParts(c).name; }, sign.name, 2);
+      if (wrong.length < 2) return null;
+      const options = shuffleList([sign.name].concat(wrong));
+      return {
+        q: card.q,
+        prompt: '',
+        image: card.image || null,
+        letters: ['A', 'B', 'C'],
+        options: options,
+        correct: options.indexOf(sign.name),
+        explain: sign.explain
+      };
+    }
+
+    const answer = String(card.a || '').trim();
+    if (!answer) return null;
+    const wrong = examDistractors(pool, card, function (c) { return c.a; }, answer, 2);
+    if (wrong.length < 2) return null;
+    const options = shuffleList([answer].concat(wrong));
+    return {
+      q: card.q,
+      prompt: '',
+      image: card.image || null,
+      letters: ['A', 'B', 'C'],
+      options: options,
+      correct: options.indexOf(answer),
+      explain: ''
+    };
+  }
+
+  async function loadExamPool(ids) {
+    const pool = [];
+    for (const id of (ids || [])) {
+      const file = (lang === 'en' ? 'cards/en/' : 'cards/') + id + '.json';
+      try {
+        const res = await fetch(file, { cache: 'no-store' });
+        if (!res.ok) continue;
+        const data = await res.json();
+        (data.cards || []).forEach(function (c) {
+          pool.push({ q: c.q, a: c.a, image: c.image || null, index: pool.length });
+        });
+      } catch (e) { /* sleppa */ }
+    }
+    return pool;
+  }
+
   async function buildExamQuestions() {
     let cfg = null;
     try {
@@ -771,26 +884,29 @@ document.addEventListener('DOMContentLoaded', function () {
     } catch (e) { cfg = null; }
     if (!cfg) return [];
 
-    const picked = [];
+    const questions = [];
+
     for (const group of (cfg.sets || [])) {
-      const pool = [];
-      for (const id of (group.ids || [])) {
-        const file = (lang === 'en' ? 'cards/en/' : 'cards/') + id + '.json';
-        try {
-          const res = await fetch(file, { cache: 'no-store' });
-          if (!res.ok) continue;
-          const data = await res.json();
-          (data.cards || []).forEach(function (c) {
-            pool.push({ q: c.q, a: c.a, image: c.image || null });
-          });
-        } catch (e) { /* næsta safn */ }
-      }
-      shuffleList(pool);
-      pool.slice(0, group.count || 0).forEach(function (c) { picked.push(c); });
+      const pool = await loadExamPool(group.ids);
+      const filter = group.filter || '';
+      const cards = pool.filter(function (c) {
+        const kind = examCardKind(c);
+        if (filter === 'truefalse') return kind === 'truefalse';
+        if (filter === 'choice') return kind === 'choice';
+        if (filter === 'open') return kind === 'open';
+        if (filter === 'sign') return kind === 'sign';
+        return true;
+      });
+      shuffleList(cards);
+
+      cards.slice(0, group.count || 0).forEach(function (card) {
+        const question = buildExamQuestion(card, pool);
+        if (question) questions.push(question);
+      });
     }
 
-    shuffleList(picked);
-    return picked.slice(0, cfg.total || 40);
+    shuffleList(questions);
+    return questions.slice(0, cfg.total || 40);
   }
 
   async function renderExam(page) {
@@ -804,7 +920,7 @@ document.addEventListener('DOMContentLoaded', function () {
       exam = {
         pageId: page.id,
         questions: questions,
-        answers: questions.map(function () { return ''; }),
+        answers: questions.map(function () { return null; }),
         index: 0,
         started: false,
         finished: false
@@ -817,8 +933,9 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   function renderExamIntro(page) {
+    const intro = t('examIntro').replace('{total}', String(exam.questions.length));
     pageBody.innerHTML = pageHeader(page) +
-      '<div class="exam-intro"><p>' + escapeHtml(t('examIntro')) + '</p></div>' +
+      '<div class="exam-intro"><p>' + escapeHtml(intro) + '</p></div>' +
       '<div class="exam-actions">' +
         '<button type="button" class="cards-btn primary" id="examStart">' + escapeHtml(t('examStart')) + '</button>' +
       '</div>';
@@ -835,10 +952,23 @@ document.addEventListener('DOMContentLoaded', function () {
     const total = exam.questions.length;
     const item = exam.questions[exam.index];
     const isLast = exam.index === total - 1;
+    const chosen = exam.answers[exam.index];
 
     const image = item.image
       ? '<figure class="exam-image"><img src="' + escapeHtml(item.image) + '" alt="" loading="lazy"></figure>'
       : '';
+    const prompt = item.prompt
+      ? '<p class="exam-prompt">' + escapeHtml(item.prompt) + '</p>'
+      : '';
+
+    const options = item.options.map(function (option, i) {
+      const letter = item.letters
+        ? '<span class="exam-option-letter">' + escapeHtml(item.letters[i]) + '</span>'
+        : '';
+      return '<button type="button" class="exam-option' + (chosen === i ? ' selected' : '') +
+        '" data-option="' + i + '" aria-pressed="' + (chosen === i ? 'true' : 'false') + '">' +
+        letter + '<span class="exam-option-text">' + escapeHtml(option) + '</span></button>';
+    }).join('');
 
     pageBody.innerHTML = pageHeader(page) +
       '<p class="cards-progress">' +
@@ -846,30 +976,33 @@ document.addEventListener('DOMContentLoaded', function () {
       '</p>' +
       '<div class="article-tools"></div>' +
       image +
+      prompt +
       '<p class="exam-question">' + escapeHtml(item.q) + '</p>' +
-      '<label class="exam-label" for="examAnswer">' + escapeHtml(t('examAnswerLabel')) + '</label>' +
-      '<textarea id="examAnswer" class="exam-textarea" rows="4" placeholder="' +
-        escapeHtml(t('examAnswerPlaceholder')) + '">' + escapeHtml(exam.answers[exam.index]) + '</textarea>' +
+      '<div class="exam-options" role="group">' + options + '</div>' +
       '<div class="exam-actions">' +
-        '<button type="button" class="cards-btn" id="examDictate">' + escapeHtml(t('examDictate')) + '</button>' +
-        '<button type="button" class="cards-btn primary" id="examNext">' +
+        '<button type="button" class="cards-btn primary" id="examNext"' + (chosen === null ? ' disabled' : '') + '>' +
           escapeHtml(isLast ? t('examFinish') : t('examNext')) +
         '</button>' +
       '</div>';
 
-    addReadButton(pageBody, item.q);
+    addReadButton(pageBody, (item.prompt ? item.prompt + ' ' : '') + item.q);
 
-    const box = document.getElementById('examAnswer');
-    box.addEventListener('input', function () {
-      exam.answers[exam.index] = box.value;
+    const next = document.getElementById('examNext');
+
+    Array.prototype.forEach.call(pageBody.querySelectorAll('.exam-option'), function (btn) {
+      btn.addEventListener('click', function () {
+        exam.answers[exam.index] = Number(btn.getAttribute('data-option'));
+        Array.prototype.forEach.call(pageBody.querySelectorAll('.exam-option'), function (other) {
+          const on = other === btn;
+          other.classList.toggle('selected', on);
+          other.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        if (next) next.disabled = false;
+      });
     });
 
-    document.getElementById('examDictate').addEventListener('click', function () {
-      toggleDictation(box);
-    });
-
-    document.getElementById('examNext').addEventListener('click', function () {
-      exam.answers[exam.index] = box.value;
+    if (next) next.addEventListener('click', function () {
+      if (exam.answers[exam.index] === null) return;
       if (isLast) {
         exam.finished = true;
         if (window.ReadAloud) window.ReadAloud.stop();
@@ -881,168 +1014,20 @@ document.addEventListener('DOMContentLoaded', function () {
       const target = document.querySelector('.reader-body');
       if (target) target.scrollIntoView({ block: 'start' });
     });
-
-    box.focus({ preventScroll: true });
-  }
-
-  function toggleDictation(box) {
-    if (recognition) {
-      stopDictation();
-      return;
-    }
-
-    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-    const btn = document.getElementById('examDictate');
-
-    if (!SR) {
-      if (btn) {
-        btn.textContent = t('examDictateUnsupported');
-        btn.disabled = true;
-      }
-      return;
-    }
-
-    try {
-      recognition = new SR();
-      recognition.lang = lang === 'en' ? 'en-US' : 'is-IS';
-      recognition.continuous = true;
-      recognition.interimResults = false;
-      recognition.onresult = function (e) {
-        let text = '';
-        for (let i = e.resultIndex; i < e.results.length; i++) {
-          if (e.results[i].isFinal) text += e.results[i][0].transcript;
-        }
-        text = text.trim();
-        if (!text) return;
-        const base = box.value.trim();
-        box.value = base ? base + ' ' + text : text;
-        box.dispatchEvent(new Event('input'));
-      };
-      recognition.onerror = function () { stopDictation(); };
-      recognition.onend = function () { stopDictation(); };
-      recognition.start();
-      if (btn) btn.textContent = t('examDictateStop');
-    } catch (e) {
-      recognition = null;
-      if (btn) btn.textContent = t('examDictateUnsupported');
-    }
-  }
-
-  function stopDictation() {
-    if (!recognition) return;
-    const active = recognition;
-    recognition = null;
-    try { active.stop(); } catch (e) { /* hunsa */ }
-    const btn = document.getElementById('examDictate');
-    if (btn) btn.textContent = t('examDictate');
-  }
-
-  function foldText(value) {
-    return String(value || '')
-      .toLowerCase()
-      .replace(/á/g, 'a').replace(/é/g, 'e').replace(/í/g, 'i').replace(/ó/g, 'o')
-      .replace(/ú/g, 'u').replace(/ý/g, 'y').replace(/þ/g, 'th').replace(/æ/g, 'ae')
-      .replace(/ö/g, 'o').replace(/ð/g, 'd')
-      .replace(/[^a-z0-9]+/g, ' ')
-      .trim();
-  }
-
-  function wordKey(word) {
-    return word.length > 4 ? word.slice(0, 4) : word;
-  }
-
-  function keyWords(text) {
-    const keys = new Set();
-    foldText(text).split(' ').forEach(function (word) {
-      if (!word) return;
-      if (word.length < 3 && !/^[0-9]+$/.test(word)) return;
-      if (EXAM_STOPWORDS.has(word)) return;
-      keys.add(wordKey(word));
-    });
-    return keys;
-  }
-
-  function keyRatio(expectedText, answerText) {
-    const keys = keyWords(expectedText);
-    if (!keys.size) return foldText(expectedText) === foldText(answerText) ? 1 : 0;
-    const userKeys = keyWords(answerText);
-    const digits = foldText(answerText).replace(/ /g, '');
-    let matched = 0;
-    keys.forEach(function (k) {
-      if (userKeys.has(k)) matched += 1;
-      else if (/^[0-9]+$/.test(k) && digits.indexOf(k) !== -1) matched += 1;
-    });
-    return matched / keys.size;
-  }
-
-  function gradeExamCard(card, rawAnswer) {
-    const answer = String(rawAnswer || '').trim();
-    if (!answer) return 'wrong';
-
-    const expected = String(card.a || '');
-    const expFold = foldText(expected);
-    const answerFold = foldText(answer);
-    const tokens = answerFold ? answerFold.split(' ') : [];
-
-    // Spurningar af gerðinni „Rétt eða rangt?“
-    if (expFold === 'rett' || expFold === 'rangt' || expFold === 'true' || expFold === 'false') {
-      const positive = expFold === 'rett' || expFold === 'true';
-      let verdict = null;
-      if (tokens.indexOf('rangt') !== -1 || tokens.indexOf('rang') !== -1 ||
-          tokens.indexOf('wrong') !== -1 || tokens.indexOf('false') !== -1 || tokens.indexOf('nei') !== -1) {
-        verdict = false;
-      } else if (tokens.indexOf('rett') !== -1 || tokens.indexOf('right') !== -1 ||
-                 tokens.indexOf('true') !== -1 || tokens.indexOf('ja') !== -1) {
-        verdict = true;
-      }
-      if (verdict === null) return 'wrong';
-      return verdict === positive ? 'correct' : 'wrong';
-    }
-
-    // Krossaspurningar: svarið byrjar á „A)“, „B)“ og svo framvegis
-    const choice = expected.match(/^\s*[A-D]\)\s*[\s\S]+$/);
-    if (choice) {
-      const letter = expected.trim().charAt(0).toLowerCase();
-      const option = expected.trim().replace(/^[A-D]\)\s*/, '');
-      const picked = answer.match(/^\s*([A-Da-d])\s*[).:\-]/);
-      if (picked) return picked[1].toLowerCase() === letter ? 'correct' : 'wrong';
-      if (answerFold === letter) return 'correct';
-      const ratio = keyRatio(option, answer);
-      if (ratio >= 0.5) return 'correct';
-      return ratio >= 0.25 ? 'partial' : 'wrong';
-    }
-
-    // Umferðarmerki: númer eða heiti merkisins
-    if (/^Hvaða umferðarmerki/i.test(card.q || '') || /^Which road sign/i.test(card.q || '')) {
-      const parts = expected.match(/^\s*([0-9]+(?:\.[0-9]+)?)\s+([\s\S]+)$/);
-      if (parts) {
-        const digits = parts[1].replace(/[^0-9]/g, '');
-        const answerDigits = answer.replace(/[^0-9]/g, '');
-        if (digits && answerDigits.indexOf(digits) !== -1) return 'correct';
-        const ratio = keyRatio(parts[2].split('.')[0], answer);
-        if (ratio >= 0.5) return 'correct';
-        return ratio >= 0.25 ? 'partial' : 'wrong';
-      }
-    }
-
-    const ratio = keyRatio(expected, answer);
-    if (ratio >= 0.5) return 'correct';
-    return ratio >= 0.25 ? 'partial' : 'wrong';
   }
 
   function renderExamResult(page) {
     const total = exam.questions.length;
-    let points = 0;
     let correct = 0;
 
-    const rows = exam.questions.map(function (card, i) {
-      const status = gradeExamCard(card, exam.answers[i]);
-      if (status === 'correct') { points += 1; correct += 1; }
-      else if (status === 'partial') { points += 0.5; }
-      return { card: card, answer: exam.answers[i], status: status };
+    const rows = exam.questions.map(function (item, i) {
+      const chosen = exam.answers[i];
+      const isRight = chosen === item.correct;
+      if (isRight) correct += 1;
+      return { item: item, chosen: chosen, isRight: isRight };
     });
 
-    const score = total ? (points / total) * 10 : 0;
+    const score = total ? (correct / total) * 10 : 0;
     const scoreText = score.toFixed(1).replace('.', lang === 'en' ? '.' : ',');
 
     pageBody.innerHTML = pageHeader(page) +
@@ -1054,20 +1039,20 @@ document.addEventListener('DOMContentLoaded', function () {
       '</div>' +
       '<ol class="exam-list">' +
         rows.map(function (row) {
-          const badge = row.status === 'correct' ? t('examCorrect')
-            : row.status === 'partial' ? t('examPartial') : t('examWrong');
-          const answer = String(row.answer || '').trim();
-          return '<li class="exam-item ' + row.status + '">' +
-            '<span class="exam-badge">' + escapeHtml(badge) + '</span>' +
-            '<p class="exam-item-q">' + escapeHtml(row.card.q) + '</p>' +
+          const item = row.item;
+          const chosenText = row.chosen === null ? t('examNoAnswer') : item.options[row.chosen];
+          return '<li class="exam-item ' + (row.isRight ? 'correct' : 'wrong') + '">' +
+            '<span class="exam-badge">' + escapeHtml(row.isRight ? t('examCorrect') : t('examWrong')) + '</span>' +
+            '<p class="exam-item-q">' + escapeHtml((item.prompt ? item.prompt + ' ' : '') + item.q) + '</p>' +
             '<p class="exam-your"><strong>' + escapeHtml(t('examYourAnswer')) + ':</strong> ' +
-              escapeHtml(answer || t('examNoAnswer')) + '</p>' +
-            '<p class="exam-model"><strong>' + escapeHtml(t('examModelAnswer')) + ':</strong> ' +
-              escapeHtml(row.card.a) + '</p>' +
+              escapeHtml(chosenText) + '</p>' +
+            (row.isRight ? '' :
+              '<p class="exam-model"><strong>' + escapeHtml(t('examCorrectAnswer')) + ':</strong> ' +
+                escapeHtml(item.options[item.correct]) + '</p>') +
+            (item.explain ? '<p class="exam-explain">' + escapeHtml(item.explain) + '</p>' : '') +
           '</li>';
         }).join('') +
       '</ol>' +
-      '<p class="exam-note">' + escapeHtml(t('examNote')) + '</p>' +
       '<div class="exam-actions">' +
         '<button type="button" class="cards-btn primary" id="examNew">' + escapeHtml(t('examNew')) + '</button>' +
       '</div>';

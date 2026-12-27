@@ -98,13 +98,21 @@ YouTube-hlekkir verða að innfelldum spilara, beinir .mp4-hlekkir verða að my
 
 ### Æfingapróf
 
-Síðan **Æfingapróf** (aftast í efnisyfirlitinu) býr til 40 spurningar af handahófi úr öllum spjaldasöfnum: 10 úr munnlega prófinu, 8 úr b-réttindum, 4 úr verkefnum, 6 úr ýmsum spurningum og 12 úr umferðarmerkjunum. Uppsetningin er í `kennsluvefur/exam.json`: `total` er fjöldi spurninga og í `sets` er hver hópur með `ids` (hvaðan dregið er) og `count` (hversu margar spurningar úr honum). Breyttu þar ef þú vilt aðrar áherslur; `count` má aldrei vera hærra en fjöldi spjalda í safninu.
+Síðan **Æfingapróf** (aftast í efnisyfirlitinu) býr til 40 spurningar af handahófi með valmöguleikum; engir svarsreitir. Uppsetningin er í `kennsluvefur/exam.json`:
 
-- Nemandi skrifar svarið í textareitinn (eða ýtir á „Tala inn“ ef vafrinn styður talgreiningu) og heldur áfram.
-- Þegar öllum 40 spurningum er svarað birtist einkunn á skalanum 0–10 og listi yfir allar spurningarnar: hvort svar var rétt, að hluta eða rangt, hvað nemandinn skrifaði og fyrirmyndarsvarið.
-- Matið er sjálfvirkt og byggir á lykilorðum: texti er felldur til (hástafir og íslenskir stafir) og borinn saman við fyrirmyndarsvarið. Svar er rétt ef að minnsta kosti helmingur lykilorða kemur fyrir og að hluta ef 25–50%. „Rétt eða rangt“-spurningar og krossaspurningar (A/B/C) eru metnar sérstaklega, og fyrir umferðarmerki dugar annaðhvort númerið eða heitið.
-- Spurningarnar og röðin eru dregin af handahófi í hvert sinn sem prófið er tekið.
-- Ekkert er vistað um svörin; prófið er aðeins í vafranum.
+- `total` er fjöldi spurninga í prófinu.
+- `sets` er listi af hópum. Hver hópur hefur `ids` (hvaðan dregið er), `count` (hversu margar) og valfrjálst `filter` (`truefalse`, `choice`, `open` eða `sign`).
+
+Sjálfgefin uppsetning: 8 spurningar af gerðinni „Rétt eða rangt?“, 6 krossaspurningar úr „Ýmsum spurningum“, 8 úr munnlega prófinu, 8 úr b-réttindum og 10 umferðarmerki.
+
+Hvernig spurningarnar verða til:
+
+- **Rétt eða rangt** — spjöld sem hafa „Rétt.“ eða „Rangt.“ sem svar birtast með tveimur valmöguleikum, Rétt og Rangt.
+- **A, B, C** — krossaspjöldin í „Ýmsum spurningum“ birtast með sínum eigin valkostum.
+- **Umferðarmerki** — myndin birtist og þrír valkostir eru heiti merkja: rétta heitið og tvö önnur heiti úr sama hluta reglugerðarinnar.
+- **Aðrar spurningar** (munnlegt próf, b-réttindi) — rétta svarið er svarið við spjaldinu og tveir röngu kostirnir eru svör við nálægum spjöldum í sama safni, svo þeir séu úr sama efni.
+
+Þegar öllum spurningum er svarað birtist einkunn á skalanum 0–10, fjöldi réttra svara og listi yfir hverja spurningu: hvað var valið, hvað var rétt og skýring (fyrir umferðarmerki). Hnappur býður upp á nýtt próf með nýjum spurningum. Ekkert er vistað; prófið er aðeins í vafranum.
 
 ### Ýmsar spurningar
 

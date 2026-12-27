@@ -1,10 +1,10 @@
 {
   "total": 40,
   "sets": [
-    { "ids": ["munnlegt-prof"], "count": 10 },
+    { "ids": ["ymsar-spurningar"], "filter": "truefalse", "count": 8 },
+    { "ids": ["ymsar-spurningar"], "filter": "choice", "count": 6 },
+    { "ids": ["munnlegt-prof"], "count": 8 },
     { "ids": ["b-rettindi"], "count": 8 },
-    { "ids": ["verkefni"], "count": 4 },
-    { "ids": ["ymsar-spurningar"], "count": 6 },
     {
       "ids": [
         "100-vidvorunarmerki",
@@ -17,7 +17,7 @@
         "800-undirmerki",
         "900-onnur-merki"
       ],
-      "count": 12
+      "count": 10
     }
   ]
 }
