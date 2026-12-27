@@ -49,6 +49,12 @@
       "pages": [
         { "id": "heimildir", "title": "Heimildir", "type": "sources" }
       ]
+    },
+    {
+      "title": "Æfingapróf",
+      "pages": [
+        { "id": "aefingaprof", "title": "Æfingapróf", "type": "exam" }
+      ]
     }
   ]
 }

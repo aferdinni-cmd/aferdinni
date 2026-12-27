@@ -1,0 +1,23 @@
+{
+  "total": 40,
+  "sets": [
+    { "ids": ["munnlegt-prof"], "count": 10 },
+    { "ids": ["b-rettindi"], "count": 8 },
+    { "ids": ["verkefni"], "count": 4 },
+    { "ids": ["ymsar-spurningar"], "count": 6 },
+    {
+      "ids": [
+        "100-vidvorunarmerki",
+        "200-forgangsmerki",
+        "300-bannmerki",
+        "400-bodmerki",
+        "500-serreglumerki",
+        "600-upplysingamerki",
+        "700-vegvisar",
+        "800-undirmerki",
+        "900-onnur-merki"
+      ],
+      "count": 12
+    }
+  ]
+}

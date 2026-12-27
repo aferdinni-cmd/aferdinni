@@ -49,6 +49,12 @@
       "pages": [
         { "id": "heimildir", "title": "Sources", "type": "sources" }
       ]
+    },
+    {
+      "title": "Practice test",
+      "pages": [
+        { "id": "aefingaprof", "title": "Practice test", "type": "exam" }
+      ]
     }
   ]
 }

@@ -19,6 +19,7 @@ Vefsíða fyrir ökukennsluna Á ferðinni: opinber kynning fyrir komandi nemend
 | `kennsluvefur/content.en.json` | Gömlu ensku kaflarnir (ekki lengur í efnisyfirlitinu) |
 | `kennsluvefur/pages.json`, `pages.en.json` | Uppbygging kennsluvefsins: hlutar og síður |
 | `kennsluvefur/cards/*.json` | Flettispjöld, eitt safn á hverja síðu (enska í `cards/en/`) |
+| `kennsluvefur/exam.json` | Uppsetning æfingaprófsins: fjöldi spurninga og hvaðan þær eru dregnar |
 | `kennsluvefur/videos.json`, `videos.en.json` | Myndbönd |
 | `kennsluvefur/sources.json`, `sources.en.json` | Heimildir |
 
@@ -47,6 +48,7 @@ Kennsluvefurinn er byggður úr hlutum og síðum sem eru skilgreindir í `kenns
 5. **Verkefni** — aðstæður úr akstri með skýringu á bakhlið
 6. **Myndbönd**
 7. **Heimildir**
+8. **Æfingapróf** — 40 spurningar af handahófi úr öllu efninu
 
 Hver síða hefur sína skrá í `kennsluvefur/cards/` (enska í `cards/en/`). Til að bæta við spjaldi er færsla sett í viðkomandi skrá:
 
@@ -93,6 +95,16 @@ YouTube-hlekkir verða að innfelldum spilara, beinir .mp4-hlekkir verða að my
 ### Flettispjöld á síðunum
 
 Á hverri spjaldasíðu birtast „Flettispjöld“ með spurningu á framhlið og svari á bakhlið. Ýttu á spjaldið til að snúa því, notaðu „Fyrri“ og „Næsta“ (hringinn) og „Stokka“ til að blanda. Lyklaborð: Enter/bil snýr, örvar fara á milli.
+
+### Æfingapróf
+
+Síðan **Æfingapróf** (aftast í efnisyfirlitinu) býr til 40 spurningar af handahófi úr öllum spjaldasöfnum: 10 úr munnlega prófinu, 8 úr b-réttindum, 4 úr verkefnum, 6 úr ýmsum spurningum og 12 úr umferðarmerkjunum. Uppsetningin er í `kennsluvefur/exam.json`: `total` er fjöldi spurninga og í `sets` er hver hópur með `ids` (hvaðan dregið er) og `count` (hversu margar spurningar úr honum). Breyttu þar ef þú vilt aðrar áherslur; `count` má aldrei vera hærra en fjöldi spjalda í safninu.
+
+- Nemandi skrifar svarið í textareitinn (eða ýtir á „Tala inn“ ef vafrinn styður talgreiningu) og heldur áfram.
+- Þegar öllum 40 spurningum er svarað birtist einkunn á skalanum 0–10 og listi yfir allar spurningarnar: hvort svar var rétt, að hluta eða rangt, hvað nemandinn skrifaði og fyrirmyndarsvarið.
+- Matið er sjálfvirkt og byggir á lykilorðum: texti er felldur til (hástafir og íslenskir stafir) og borinn saman við fyrirmyndarsvarið. Svar er rétt ef að minnsta kosti helmingur lykilorða kemur fyrir og að hluta ef 25–50%. „Rétt eða rangt“-spurningar og krossaspurningar (A/B/C) eru metnar sérstaklega, og fyrir umferðarmerki dugar annaðhvort númerið eða heitið.
+- Spurningarnar og röðin eru dregin af handahófi í hvert sinn sem prófið er tekið.
+- Ekkert er vistað um svörin; prófið er aðeins í vafranum.
 
 ### Ýmsar spurningar
 
