@@ -49,10 +49,6 @@
       "pages": [
         { "id": "heimildir", "title": "Heimildir", "type": "sources" }
       ]
-    },
-    {
-      "title": "Námsefni í köflum",
-      "source": "chapters"
     }
   ]
 }

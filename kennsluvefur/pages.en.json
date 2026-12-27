@@ -49,10 +49,6 @@
       "pages": [
         { "id": "heimildir", "title": "Sources", "type": "sources" }
       ]
-    },
-    {
-      "title": "Course material in chapters",
-      "source": "chapters"
     }
   ]
 }

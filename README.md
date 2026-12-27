@@ -11,12 +11,12 @@ Vefsíða fyrir ökukennsluna Á ferðinni: opinber kynning fyrir komandi nemend
 | `script.js` | Farsímavalmynd |
 | `kennsluvefur/index.html` | Læstur kennsluvefur (lykilorðsgátt) |
 | `kennsluvefur/gate.js` | Innskráning og birting námsefnis |
-| `kennsluvefur/content.json` | Námsefnið í köflum |
+| `kennsluvefur/content.json` | Gömlu námskaflarnir (ekki lengur í efnisyfirlitinu) |
 | `kennsluvefur/kennsluvefur.css` | Stíll fyrir kennsluvefinn |
 | `assets/logo.jpg` | Merkið (notað í haus, á forsíðu og í kennsluvef) |
 | `assets/favicon.png`, `assets/apple-touch-icon.png` | Tákn í vafraflipa og á heimaskjá |
 | `en/index.html` | Enska forsíðan |
-| `kennsluvefur/content.en.json` | Enska námsefnið |
+| `kennsluvefur/content.en.json` | Gömlu ensku kaflarnir (ekki lengur í efnisyfirlitinu) |
 | `kennsluvefur/pages.json`, `pages.en.json` | Uppbygging kennsluvefsins: hlutar og síður |
 | `kennsluvefur/cards/*.json` | Flettispjöld, eitt safn á hverja síðu (enska í `cards/en/`) |
 | `kennsluvefur/videos.json`, `videos.en.json` | Myndbönd |
@@ -47,7 +47,6 @@ Kennsluvefurinn er byggður úr hlutum og síðum sem eru skilgreindir í `kenns
 5. **Verkefni** — aðstæður úr akstri með skýringu á bakhlið
 6. **Myndbönd**
 7. **Heimildir**
-8. **Námsefni í köflum** — gömlu kaflarnir úr `content.json`
 
 Hver síða hefur sína skrá í `kennsluvefur/cards/` (enska í `cards/en/`). Til að bæta við spjaldi er færsla sett í viðkomandi skrá:
 
