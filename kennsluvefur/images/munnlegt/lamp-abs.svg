@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <rect width="480" height="300" fill="#ffffff"/>
+  <circle cx="240" cy="150" r="62" fill="none" stroke="#c98a12" stroke-width="9"/>
+  <text x="240" y="163" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="bold" fill="#c98a12">ABS</text>
+  <path d="M168 104 Q132 150 168 196" fill="none" stroke="#c98a12" stroke-width="9" stroke-linecap="round"/>
+  <path d="M312 104 Q348 150 312 196" fill="none" stroke="#c98a12" stroke-width="9" stroke-linecap="round"/>
+</svg>

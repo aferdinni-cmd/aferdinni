@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <rect width="480" height="300" fill="#ffffff"/>
+  <rect x="54" y="70" width="372" height="160" rx="22" fill="#f1f2f4" stroke="#c9ccd1" stroke-width="4"/>
+  <circle cx="126" cy="150" r="40" fill="#16181c"/>
+  <line x1="126" y1="150" x2="126" y2="116" stroke="#f1f2f4" stroke-width="9" stroke-linecap="round"/>
+  <text x="188" y="144" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#16181c">LOCK</text>
+  <text x="188" y="176" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#16181c">ACC</text>
+  <text x="188" y="208" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#16181c">ON  ·  START</text>
+</svg>

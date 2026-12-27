@@ -1,3 +1,496 @@
 {
-  "cards": []
+  "cards": [
+    {
+      "q": "Hvað sýnir eldsneytismælirinn?",
+      "a": "Hversu mikið eldsneyti er eftir á tankinum.",
+      "image": "images/munnlegt/fuel-gauge.jpg"
+    },
+    {
+      "q": "Hvað sýnir hitamælir vélarinnar?",
+      "a": "Hitastig vélarinnar eða kælikerfisins.",
+      "image": "images/munnlegt/gauge-temp.svg"
+    },
+    {
+      "q": "Hvað getur ofhitun kælikerfis bent til?",
+      "a": "Að vélin eða kælikerfið sé of heitt.",
+      "image": "images/munnlegt/gauge-temp.svg"
+    },
+    {
+      "q": "Hvað sýnir hraðamælirinn?",
+      "a": "Hraða ökutækisins.",
+      "image": "images/munnlegt/speedometer.jpg"
+    },
+    {
+      "q": "Hvað sýnir kílómetramælirinn?",
+      "a": "Heildarakstur ökutækisins.",
+      "image": "images/munnlegt/gauge-odometer.svg"
+    },
+    {
+      "q": "Hvað sýnir snúningshraðamælirinn?",
+      "a": "Snúningshraða vélarinnar.",
+      "image": "images/munnlegt/tachometer.jpg"
+    },
+    {
+      "q": "Hvað getur hemlaljós í mælaborði gefið til kynna?",
+      "a": "Viðvörun sem tengist hemlakerfinu eða stöðu handhemils.",
+      "image": "images/munnlegt/brake-warning-light.jpg"
+    },
+    {
+      "q": "Hvað getur smurolíuljós gefið til kynna?",
+      "a": "Viðvörun um olíuþrýsting eða smurkerfi vélarinnar.",
+      "image": "images/munnlegt/lamp-oil.svg"
+    },
+    {
+      "q": "Hvað getur hleðsluljós gefið til kynna?",
+      "a": "Að hleðslukerfi rafgeymisins virki ekki sem skyldi.",
+      "image": "images/munnlegt/lamp-battery.svg"
+    },
+    {
+      "q": "Hvað eru hættuljós?",
+      "a": "Ljós sem blikka samtímis til að vara aðra vegfarendur við hættu eða stöðvun.",
+      "image": "images/munnlegt/hazard.svg"
+    },
+    {
+      "q": "Hvaða ljós þarf ökumaður að kunna að kveikja á?",
+      "a": "Dagljós, aðalljós, há ljós, lá ljós og stöðuljós.",
+      "image": "images/munnlegt/brake-warning-light.jpg"
+    },
+    {
+      "q": "Hvernig finnur þú rofann fyrir þokuljós?",
+      "a": "Með því að þekkja ljósarofann og táknin fyrir þokuljós.",
+      "image": "images/munnlegt/lamp-fog-front.svg"
+    },
+    {
+      "q": "Hvað eru stöðuljós?",
+      "a": "Ljós sem sýna staðsetningu ökutækisins.",
+      "image": "images/munnlegt/lamp-position.svg"
+    },
+    {
+      "q": "Hvað eru dagljós?",
+      "a": "Ljós sem eru ætluð til að gera ökutækið sýnilegra í dagsbirtu.",
+      "image": "images/munnlegt/lamp-position.svg"
+    },
+    {
+      "q": "Hvað eru aðalljós?",
+      "a": "Ljós sem lýsa veginn fyrir framan ökutækið.",
+      "image": "images/munnlegt/headlights-night.jpg"
+    },
+    {
+      "q": "Hver er munurinn á háum og lágum ljósum?",
+      "a": "Þau eru mismunandi ljósastillingar aðalljósa sem ökumaður þarf að kunna að velja eftir aðstæðum.",
+      "image": "images/munnlegt/lamp-highbeam.svg"
+    },
+    {
+      "q": "Hvað þarf að kunna varðandi þokuljós að framan?",
+      "a": "Að finna rofann og kunna að kveikja og slökkva á þeim.",
+      "image": "images/munnlegt/front-fog-light.jpg"
+    },
+    {
+      "q": "Hvað þarf að kunna varðandi þokuljós að aftan?",
+      "a": "Að finna rofann og kunna rétta notkun þeirra.",
+      "image": "images/munnlegt/lamp-fog-rear.svg"
+    },
+    {
+      "q": "Hvers vegna þarf ökumaður að kunna á ljósarofana?",
+      "a": "Til að geta valið rétta lýsingu við mismunandi aðstæður.",
+      "image": "images/munnlegt/brake-warning-light.jpg"
+    },
+    {
+      "q": "Hvað þarf að gera ef ljósabúnaður virkar ekki?",
+      "a": "Bregðast við biluninni og tryggja að ökutækið sé ekki notað þannig að það skapi hættu.",
+      "image": "images/munnlegt/lamp-lowbeam.svg"
+    },
+    {
+      "q": "Hvað merkir LOCK í kveikjulás?",
+      "a": "Læsta staðan þar sem stýrislæsing getur verið virk.",
+      "image": "images/munnlegt/switch-ignition.svg"
+    },
+    {
+      "q": "Hvað gerist þegar kveikt er á rafkerfinu?",
+      "a": "Mælaborð og rafkerfi ökutækisins virkjast.",
+      "image": "images/munnlegt/switch-ignition.svg"
+    },
+    {
+      "q": "Hvað gerist þegar vélin er ræst?",
+      "a": "Startarinn snýr vélinni þar til hún fer í gang.",
+      "image": "images/munnlegt/switch-ignition.svg"
+    },
+    {
+      "q": "Hvað er startari?",
+      "a": "Rafmótor sem snýr vélinni við gangsetningu.",
+      "image": "images/munnlegt/switch-ignition.svg"
+    },
+    {
+      "q": "Hvað er stýrislæsing?",
+      "a": "Öryggisbúnaður sem læsir stýrinu þegar ökutækið er læst.",
+      "image": "images/munnlegt/switch-ignition.svg"
+    },
+    {
+      "q": "Hvað þarf að athuga áður en vélin er ræst?",
+      "a": "Að aðstæður séu öruggar og að ökumaður sé rétt staðsettur og tilbúinn til aksturs.",
+      "image": "images/munnlegt/dashboard.svg"
+    },
+    {
+      "q": "Hvað er aflstýri?",
+      "a": "Kerfi sem auðveldar ökumanni að snúa stýrinu.",
+      "image": "images/munnlegt/lamp-powersteering.svg"
+    },
+    {
+      "q": "Hvað þarf að kunna varðandi útvarp og miðstöð?",
+      "a": "Að finna stjórntæki og kunna að nota þau.",
+      "image": "images/munnlegt/climate.svg"
+    },
+    {
+      "q": "Hvað er hægt að stilla í miðstöðinni?",
+      "a": "Meðal annars stefnu lofts og hvort notað sé inniloft eða útiloft.",
+      "image": "images/munnlegt/climate.svg"
+    },
+    {
+      "q": "Hvað þarf að kunna varðandi rúðuþurrkur?",
+      "a": "Að finna stjórntæki þeirra og kunna að nota mismunandi stillingar.",
+      "image": "images/munnlegt/windshield-wiper.jpg"
+    },
+    {
+      "q": "Hvað gerir aflstýrið?",
+      "a": "Léttir ökumanni að snúa stýrinu.",
+      "image": "images/munnlegt/lamp-powersteering.svg"
+    },
+    {
+      "q": "Hvað er Brake Assist?",
+      "a": "Hemlaaðstoð sem getur aukið hemlunarþrýsting þegar skynjuð er snögg og hörð hemlun.",
+      "image": "images/munnlegt/lamp-brake.svg"
+    },
+    {
+      "q": "Hvað merkir ABS?",
+      "a": "Læsivörn hemla.",
+      "image": "images/munnlegt/lamp-abs.svg"
+    },
+    {
+      "q": "Hvert er hlutverk ABS?",
+      "a": "Að koma í veg fyrir að hjólin læsist við hemlun.",
+      "image": "images/munnlegt/lamp-abs.svg"
+    },
+    {
+      "q": "Hvernig hjálpar ABS ökumanni?",
+      "a": "Það hjálpar honum að halda stýristjórn við hemlun.",
+      "image": "images/munnlegt/lamp-abs.svg"
+    },
+    {
+      "q": "Hvað þarf að kunna um hemlakerfið?",
+      "a": "Að geta sýnt og útskýrt virkni hemlanna.",
+      "image": "images/munnlegt/lamp-brake.svg"
+    },
+    {
+      "q": "Hvað þarf að athuga með ABS-gaumljósið?",
+      "a": "Að kunna að þekkja það og vita að það er viðvörunarljós fyrir ABS-kerfið.",
+      "image": "images/munnlegt/lamp-abs.svg"
+    },
+    {
+      "q": "Hvað getur gerst ef ABS-kerfið bilar?",
+      "a": "Læsivörnin getur verið óvirk þótt hefðbundin hemlun sé áfram til staðar.",
+      "image": "images/munnlegt/lamp-abs.svg"
+    },
+    {
+      "q": "Hvers vegna er mikilvægt að kunna á stýrið?",
+      "a": "Til að hafa örugga og rétta stjórn á ökutækinu.",
+      "image": "images/munnlegt/dashboard.svg"
+    },
+    {
+      "q": "Hvað þarf ökumaður að gera ef hemlakerfi gefur viðvörun?",
+      "a": "Taka viðvörunina alvarlega og láta kanna bilunina áður en haldið er áfram að aka.",
+      "image": "images/munnlegt/lamp-brake.svg"
+    },
+    {
+      "q": "Hvað þarf að stilla áður en ekið er af stað?",
+      "a": "Sæti, sætisbak, hnakkapúða, stýri og spegla.",
+      "image": "images/munnlegt/driver-seat.jpg"
+    },
+    {
+      "q": "Hvers vegna þarf að stilla sætið?",
+      "a": "Til að ökumaður sitji rétt og geti stjórnað ökutækinu örugglega.",
+      "image": "images/munnlegt/driver-seat.jpg"
+    },
+    {
+      "q": "Hvers vegna þarf að stilla sætisbakið?",
+      "a": "Til að tryggja rétta setstöðu og góða stjórn.",
+      "image": "images/munnlegt/seat.svg"
+    },
+    {
+      "q": "Hvert er hlutverk hnakkapúða?",
+      "a": "Að styðja við höfuð og draga úr hættu á hálsmeiðslum við árekstur.",
+      "image": "images/munnlegt/seat.svg"
+    },
+    {
+      "q": "Hvað þarf að stilla á stýrinu?",
+      "a": "Stöðu þess þannig að ökumaður nái vel til þess og hafi góða stjórn.",
+      "image": "images/munnlegt/seat.svg"
+    },
+    {
+      "q": "Hvaða spegla þarf ökumaður að stilla?",
+      "a": "Innispegil og útispegla.",
+      "image": "images/munnlegt/side-mirror.jpg"
+    },
+    {
+      "q": "Hvers vegna þarf að stilla spegla?",
+      "a": "Til að hafa sem besta yfirsýn yfir umferðina.",
+      "image": "images/munnlegt/side-mirror.jpg"
+    },
+    {
+      "q": "Hvað þarf að athuga varðandi útsýn?",
+      "a": "Að ekkert hindri sjónsvið ökumanns.",
+      "image": "images/munnlegt/side-mirror.jpg"
+    },
+    {
+      "q": "Hvert er hlutverk öryggisbelta?",
+      "a": "Að halda ökumanni og farþegum í sæti við árekstur eða snögga hemlun.",
+      "image": "images/munnlegt/seat-belt.jpg"
+    },
+    {
+      "q": "Hvað þarf að athuga á öryggisbelti?",
+      "a": "Að það sé heilt, rétt stillt og að strekkibúnaður virki.",
+      "image": "images/munnlegt/driver-seat.jpg"
+    },
+    {
+      "q": "Hvert er hlutverk öryggispúða?",
+      "a": "Að veita viðbótarvörn við árekstur.",
+      "image": "images/munnlegt/steering-wheel.jpg"
+    },
+    {
+      "q": "Hvað þarf að kunna varðandi öryggispúða?",
+      "a": "Að þekkja staðsetningu þeirra og gaumljós.",
+      "image": "images/munnlegt/airbag.jpg"
+    },
+    {
+      "q": "Hvað getur gaumljós öryggispúða gefið til kynna?",
+      "a": "Að bilun sé í öryggispúðakerfinu eða að kerfið þurfi athugunar við.",
+      "image": "images/munnlegt/lamp-airbag.svg"
+    },
+    {
+      "q": "Hvers vegna þarf að ganga frá farangri?",
+      "a": "Til að hann hreyfist ekki til og valdi hættu við hemlun eða árekstur."
+    },
+    {
+      "q": "Hvað þarf að athuga áður en farangursrýmið er lokað?",
+      "a": "Að farangur sé tryggilega staðsettur og að skottið lokist rétt."
+    },
+    {
+      "q": "Hvað þarf að kunna varðandi skráningarskírteini?",
+      "a": "Að lesa upplýsingar um þyngdir ökutækis og leyfilegan eftirvagn.",
+      "image": "images/munnlegt/registration-certificate.jpg"
+    },
+    {
+      "q": "Hver er leyfð hámarksheildarþyngd bifreiðar í B-flokki samkvæmt námsefninu?",
+      "a": "Allt að 3.500 kg.",
+      "image": "images/munnlegt/registration-certificate.jpg"
+    },
+    {
+      "q": "Hversu mörg farþegasæti má bifreið í þessum flokki hafa auk ökumanns?",
+      "a": "Ekki fleiri en átta farþegasæti auk ökumanns.",
+      "image": "images/munnlegt/seat.svg"
+    },
+    {
+      "q": "Hversu þungan eftirvagn má draga samkvæmt einföldu reglunni í námsefninu?",
+      "a": "Eftirvagn með leyfða heildarþyngd allt að 750 kg.",
+      "image": "images/munnlegt/trailer.svg"
+    },
+    {
+      "q": "Má draga eftirvagn sem er þyngri en 750 kg með B-flokki?",
+      "a": "Já, ef samanlögð leyfð heildarþyngd bifreiðar og eftirvagns er ekki yfir 3.500 kg, samkvæmt reglunni sem birtist á myndinni.",
+      "image": "images/munnlegt/trailer.svg"
+    },
+    {
+      "q": "Hvers vegna þarf að skoða skráningarskírteinið?",
+      "a": "Til að kanna leyfðar þyngdir og hvort ökutækið megi draga viðkomandi eftirvagn.",
+      "image": "images/munnlegt/registration-certificate.jpg"
+    },
+    {
+      "q": "Hvað merkir leyfð heildarþyngd?",
+      "a": "Hámarksþyngd ökutækis eða eftirvagns samkvæmt skráningu.",
+      "image": "images/munnlegt/registration-certificate.jpg"
+    },
+    {
+      "q": "Hvað þarf að hafa í huga þegar eftirvagn er tengdur?",
+      "a": "Að tenging og búnaður séu rétt frágengin og að þyngdir séu innan leyfilegra marka.",
+      "image": "images/munnlegt/trailer.svg"
+    },
+    {
+      "q": "Hvað þarf ökumaður að geta sýnt í prófi varðandi eftirvagn?",
+      "a": "Að hann geti lesið viðeigandi upplýsingar í skráningarskírteini.",
+      "image": "images/munnlegt/registration-certificate.jpg"
+    },
+    {
+      "q": "Hvers vegna þarf að þekkja þyngdartakmarkanir?",
+      "a": "Til að aka ekki með óheimilan eftirvagn eða of mikla þyngd.",
+      "image": "images/munnlegt/trailer.svg"
+    },
+    {
+      "q": "Hvað þarf að kunna að gera undir húddinu?",
+      "a": "Að finna helstu forðabúr og geta athugað olíu og rúðuvökva.",
+      "image": "images/munnlegt/engine-bay.jpg"
+    },
+    {
+      "q": "Hvernig er olíumagn vélar athugað?",
+      "a": "Með því að nota olíumælistikuna samkvæmt leiðbeiningum bílsins.",
+      "image": "images/munnlegt/oil-dipstick.jpg"
+    },
+    {
+      "q": "Hvað er smurolía?",
+      "a": "Olía sem smyr hreyfanlega hluta vélarinnar.",
+      "image": "images/munnlegt/motor-oil.jpg"
+    },
+    {
+      "q": "Hvert er hlutverk olíu í vélinni?",
+      "a": "Að smyrja vélina og draga úr núningi.",
+      "image": "images/munnlegt/motor-oil.jpg"
+    },
+    {
+      "q": "Hvar er rúðuvökvi geymdur?",
+      "a": "Í forðabúri rúðuvökvakerfisins.",
+      "image": "images/munnlegt/washer-reservoir.jpg"
+    },
+    {
+      "q": "Til hvers er rúðuvökvi notaður?",
+      "a": "Til að hreinsa framrúðuna.",
+      "image": "images/munnlegt/windshield-wiper.jpg"
+    },
+    {
+      "q": "Hvað þarf að kunna varðandi eldsneyti?",
+      "a": "Að finna hvernig bensínlokið er opnað og hvar eldsneytisáfylling fer fram.",
+      "image": "images/munnlegt/fuel-cap.jpg"
+    },
+    {
+      "q": "Hvers vegna þarf að fylgjast með olíumagni?",
+      "a": "Til að tryggja að vélin hafi næga smurningu.",
+      "image": "images/munnlegt/oil-dipstick.jpg"
+    },
+    {
+      "q": "Hvað þarf að gera ef olíumagn er of lágt?",
+      "a": "Bæta á rétta olíu samkvæmt leiðbeiningum framleiðanda og kanna hvort ástæða sé fyrir olíutapi.",
+      "image": "images/munnlegt/motor-oil.jpg"
+    },
+    {
+      "q": "Hvers vegna þarf að kunna að opna húddið?",
+      "a": "Til að geta framkvæmt einfaldar athuganir og viðhald.",
+      "image": "images/munnlegt/engine-bay.jpg"
+    },
+    {
+      "q": "Hvað þarf að athuga á hjólbörðum?",
+      "a": "Mynsturdýpt, loftþrýsting, slit og slitmörk.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "Hvaða mynsturdýptir eru nefndar í námsefninu?",
+      "a": "1,6 mm og 3 mm. Rétt lágmark fer eftir viðeigandi reglum og aðstæðum.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "Hvers vegna þarf að athuga loftþrýsting í hjólbörðum?",
+      "a": "Til að tryggja rétta virkni og örugga aksturseiginleika.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "Hvað getur óeðlilegt slit á hjólbarða bent til?",
+      "a": "Að eitthvað sé ekki rétt, til dæmis loftþrýstingur eða ástand hjólabúnaðar.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "Hvað eru slitmerki á hjólbörðum?",
+      "a": "Merki sem sýna hvort mynstur hjólbarðans sé komið að slitmörkum.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "Hver er munurinn á sumar- og vetrardekkjum?",
+      "a": "Þau eru hönnuð fyrir mismunandi veður- og akstursaðstæður.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "Hvaða tímabil fyrir nagladekkjanotkun er nefnt á myndinni?",
+      "a": "Frá 1. nóvember til 15. apríl.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "Hvað þarf að athuga með rúðuþurrkublöð?",
+      "a": "Slit og hvort þau hreinsi rúðuna vel.",
+      "image": "images/munnlegt/wiper-blade.jpg"
+    },
+    {
+      "q": "Hvað þarf að geta fundið í skottinu við hjólbarðaskipti?",
+      "a": "Varadekk eða viðeigandi varabúnað, tjakk og felgulykil."
+    },
+    {
+      "q": "Hvað þarf að geta útskýrt varðandi hjólbarðaskipti?",
+      "a": "Hvernig skiptingin fer fram og hvernig tryggt er að aðstæður séu öruggar."
+    },
+    {
+      "q": "Hvar á að finna viðvörunarþríhyrning?",
+      "a": "Í geymslurými ökutækisins, oft í skotti.",
+      "image": "images/munnlegt/warning-triangle.jpg"
+    },
+    {
+      "q": "Hversu langt frá bílnum á að staðsetja viðvörunarþríhyrning samkvæmt námsefninu?",
+      "a": "Um 50–100 metra frá bílnum.",
+      "image": "images/munnlegt/warning-triangle.jpg"
+    },
+    {
+      "q": "Hvers vegna er notaður viðvörunarþríhyrningur?",
+      "a": "Til að vara aðra vegfarendur við kyrrstæðu ökutæki eða hættu.",
+      "image": "images/munnlegt/warning-triangle.jpg"
+    },
+    {
+      "q": "Hvenær getur þurft að nota hættuljós?",
+      "a": "Þegar ökutæki verður óvænt óökufært eða stöðvast við hættulegar aðstæður.",
+      "image": "images/munnlegt/hazard.svg"
+    },
+    {
+      "q": "Nefndu dæmi um aðstæður þar sem hættuljós geta verið notuð.",
+      "a": "Við bilun, dekkjaskipti eða þegar ökutæki verður bensínlaust og skapar hættu.",
+      "image": "images/munnlegt/hazard.svg"
+    },
+    {
+      "q": "Hvenær má nota hættuljós til að vara við hættu á vegi?",
+      "a": "Til dæmis þegar slys eða hindrun er framundan sem aðrir sjá ekki strax.",
+      "image": "images/munnlegt/warning-triangle.jpg"
+    },
+    {
+      "q": "Hvað þarf að kunna varðandi neyðarhjólbarða eða tímabundið varadekk?",
+      "a": "Að þekkja búnaðinn og takmarkanir hans. Nákvæmar hraða- og notkunarreglur þarf að staðfesta fyrir viðkomandi dekk.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "Hvað þarf að kunna varðandi akreinaskipti?",
+      "a": "Að meta aðstæður, athuga spegla og blinda bletti og gefa stefnuljós.",
+      "image": "images/munnlegt/side-mirror.jpg"
+    },
+    {
+      "q": "Hvað þarf að hafa í huga við akreinaskipti yfir óbrotna línu?",
+      "a": "Að fylgja umferðarreglum og virða merkingar akbrautarinnar."
+    },
+    {
+      "q": "Hvað þarf að kunna varðandi stefnuljós í hringtorgi?",
+      "a": "Að sýna öðrum vegfarendum með stefnuljósum fyrirætlanir sínar samkvæmt reglum."
+    },
+    {
+      "q": "Hvað þarf að kunna varðandi gírskiptingu?",
+      "a": "Að þekkja gírskiptingu ökutækisins og nota viðeigandi gír."
+    },
+    {
+      "q": "Hvað þarf að gera áður en farið er frá bílnum?",
+      "a": "Ganga frá bílnum á öruggan hátt og tryggja að hann sé rétt stöðvaður og frágenginn."
+    },
+    {
+      "q": "Hvað þarf að geta sýnt varðandi rúðuþurrkur?",
+      "a": "Að finna rofana og sýna hvernig þær eru notaðar.",
+      "image": "images/munnlegt/windshield-wiper.jpg"
+    },
+    {
+      "q": "Hvað þarf að geta sýnt varðandi miðstöð?",
+      "a": "Að stilla loftstefnu og velja milli innilofts og útilofts.",
+      "image": "images/munnlegt/climate.svg"
+    },
+    {
+      "q": "Hvað er mikilvægast þegar ökunemi er beðinn um að útskýra búnað í bílnum?",
+      "a": "Að geta fundið búnaðinn, sagt til hvers hann er og útskýrt hvernig hann er notaður.",
+      "image": "images/munnlegt/dashboard.svg"
+    }
+  ]
 }

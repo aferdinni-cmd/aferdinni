@@ -1,3 +1,496 @@
 {
-  "cards": []
+  "cards": [
+    {
+      "q": "What does the fuel gauge show?",
+      "a": "How much fuel is left in the tank.",
+      "image": "images/munnlegt/fuel-gauge.jpg"
+    },
+    {
+      "q": "What does the engine temperature gauge show?",
+      "a": "The temperature of the engine or cooling system.",
+      "image": "images/munnlegt/gauge-temp.svg"
+    },
+    {
+      "q": "What can overheating of the cooling system indicate?",
+      "a": "That the engine or the cooling system is too hot.",
+      "image": "images/munnlegt/gauge-temp.svg"
+    },
+    {
+      "q": "What does the speedometer show?",
+      "a": "The speed of the vehicle.",
+      "image": "images/munnlegt/speedometer.jpg"
+    },
+    {
+      "q": "What does the odometer show?",
+      "a": "The total distance the vehicle has travelled.",
+      "image": "images/munnlegt/gauge-odometer.svg"
+    },
+    {
+      "q": "What does the tachometer show?",
+      "a": "The rotational speed of the engine.",
+      "image": "images/munnlegt/tachometer.jpg"
+    },
+    {
+      "q": "What can the brake warning light on the dashboard indicate?",
+      "a": "A warning related to the brake system or to the status of the handbrake.",
+      "image": "images/munnlegt/brake-warning-light.jpg"
+    },
+    {
+      "q": "What can the engine oil light indicate?",
+      "a": "A warning about oil pressure or the lubrication system of the engine.",
+      "image": "images/munnlegt/lamp-oil.svg"
+    },
+    {
+      "q": "What can the charging light indicate?",
+      "a": "That the charging system of the battery is not working as it should.",
+      "image": "images/munnlegt/lamp-battery.svg"
+    },
+    {
+      "q": "What are hazard lights?",
+      "a": "Lights that flash simultaneously to warn other road users of danger or a stop.",
+      "image": "images/munnlegt/hazard.svg"
+    },
+    {
+      "q": "Which lights must the driver know how to switch on?",
+      "a": "Daytime running lights, headlights, high beam, low beam and position lights.",
+      "image": "images/munnlegt/brake-warning-light.jpg"
+    },
+    {
+      "q": "How do you find the switch for the fog lights?",
+      "a": "By knowing the light switch and the symbols for fog lights.",
+      "image": "images/munnlegt/lamp-fog-front.svg"
+    },
+    {
+      "q": "What are position lights?",
+      "a": "Lights that show the position of the vehicle.",
+      "image": "images/munnlegt/lamp-position.svg"
+    },
+    {
+      "q": "What are daytime running lights?",
+      "a": "Lights intended to make the vehicle more visible in daylight.",
+      "image": "images/munnlegt/lamp-position.svg"
+    },
+    {
+      "q": "What are headlights?",
+      "a": "Lights that illuminate the road ahead of the vehicle.",
+      "image": "images/munnlegt/headlights-night.jpg"
+    },
+    {
+      "q": "What is the difference between high and low beam?",
+      "a": "They are different headlight settings that the driver must know how to choose according to conditions.",
+      "image": "images/munnlegt/lamp-highbeam.svg"
+    },
+    {
+      "q": "What do you need to know about front fog lights?",
+      "a": "To find the switch and be able to turn them on and off.",
+      "image": "images/munnlegt/front-fog-light.jpg"
+    },
+    {
+      "q": "What do you need to know about rear fog lights?",
+      "a": "To find the switch and know how to use them correctly.",
+      "image": "images/munnlegt/lamp-fog-rear.svg"
+    },
+    {
+      "q": "Why does the driver need to know the light switches?",
+      "a": "To be able to choose the right lighting for different conditions.",
+      "image": "images/munnlegt/brake-warning-light.jpg"
+    },
+    {
+      "q": "What should be done if a light fails?",
+      "a": "Respond to the fault and make sure the vehicle is not used in a way that creates danger.",
+      "image": "images/munnlegt/lamp-lowbeam.svg"
+    },
+    {
+      "q": "What does LOCK mean in the ignition?",
+      "a": "The locked position where the steering lock can be engaged.",
+      "image": "images/munnlegt/switch-ignition.svg"
+    },
+    {
+      "q": "What happens when the electrical system is switched on?",
+      "a": "The dashboard and the electrical systems of the vehicle come on.",
+      "image": "images/munnlegt/switch-ignition.svg"
+    },
+    {
+      "q": "What happens when the engine is started?",
+      "a": "The starter turns the engine until it starts.",
+      "image": "images/munnlegt/switch-ignition.svg"
+    },
+    {
+      "q": "What is the starter?",
+      "a": "An electric motor that turns the engine when starting.",
+      "image": "images/munnlegt/switch-ignition.svg"
+    },
+    {
+      "q": "What is the steering lock?",
+      "a": "A safety device that locks the steering when the vehicle is locked.",
+      "image": "images/munnlegt/switch-ignition.svg"
+    },
+    {
+      "q": "What should be checked before the engine is started?",
+      "a": "That conditions are safe and that the driver is correctly positioned and ready to drive.",
+      "image": "images/munnlegt/dashboard.svg"
+    },
+    {
+      "q": "What is power steering?",
+      "a": "A system that makes it easier for the driver to turn the steering wheel.",
+      "image": "images/munnlegt/lamp-powersteering.svg"
+    },
+    {
+      "q": "What do you need to know about the radio and the climate controls?",
+      "a": "To find the controls and know how to use them.",
+      "image": "images/munnlegt/climate.svg"
+    },
+    {
+      "q": "What can be adjusted in the climate controls?",
+      "a": "Among other things the direction of the air and whether recirculated or outside air is used.",
+      "image": "images/munnlegt/climate.svg"
+    },
+    {
+      "q": "What do you need to know about the windscreen wipers?",
+      "a": "To find their controls and know how to use the different settings.",
+      "image": "images/munnlegt/windshield-wiper.jpg"
+    },
+    {
+      "q": "What does the power steering do?",
+      "a": "It makes it easier for the driver to turn the steering wheel.",
+      "image": "images/munnlegt/lamp-powersteering.svg"
+    },
+    {
+      "q": "What is Brake Assist?",
+      "a": "Braking assistance that can increase braking pressure when a sudden, hard brake application is detected.",
+      "image": "images/munnlegt/lamp-brake.svg"
+    },
+    {
+      "q": "What does ABS stand for?",
+      "a": "Anti-lock braking system.",
+      "image": "images/munnlegt/lamp-abs.svg"
+    },
+    {
+      "q": "What is the role of ABS?",
+      "a": "To prevent the wheels from locking during braking.",
+      "image": "images/munnlegt/lamp-abs.svg"
+    },
+    {
+      "q": "How does ABS help the driver?",
+      "a": "It helps the driver keep steering control while braking.",
+      "image": "images/munnlegt/lamp-abs.svg"
+    },
+    {
+      "q": "What do you need to know about the braking system?",
+      "a": "To be able to show and explain how the brakes work.",
+      "image": "images/munnlegt/lamp-brake.svg"
+    },
+    {
+      "q": "What should you know about the ABS warning light?",
+      "a": "To recognise it and know that it is the warning light for the ABS system.",
+      "image": "images/munnlegt/lamp-abs.svg"
+    },
+    {
+      "q": "What can happen if the ABS system fails?",
+      "a": "The anti-lock function may be inactive, although conventional braking is still available.",
+      "image": "images/munnlegt/lamp-abs.svg"
+    },
+    {
+      "q": "Why is it important to know how to use the steering?",
+      "a": "To have safe and correct control of the vehicle.",
+      "image": "images/munnlegt/dashboard.svg"
+    },
+    {
+      "q": "What should the driver do if the brake system gives a warning?",
+      "a": "Take the warning seriously and have the fault checked before continuing to drive.",
+      "image": "images/munnlegt/lamp-brake.svg"
+    },
+    {
+      "q": "What must be adjusted before setting off?",
+      "a": "Seat, seat back, headrest, steering wheel and mirrors.",
+      "image": "images/munnlegt/driver-seat.jpg"
+    },
+    {
+      "q": "Why does the seat need adjusting?",
+      "a": "So that the driver sits correctly and can control the vehicle safely.",
+      "image": "images/munnlegt/driver-seat.jpg"
+    },
+    {
+      "q": "Why does the seat back need adjusting?",
+      "a": "To ensure the correct seating position and good control.",
+      "image": "images/munnlegt/seat.svg"
+    },
+    {
+      "q": "What is the role of the headrest?",
+      "a": "To support the head and reduce the risk of neck injury in a collision.",
+      "image": "images/munnlegt/seat.svg"
+    },
+    {
+      "q": "What should be adjusted on the steering wheel?",
+      "a": "Its position, so that the driver can reach it comfortably and has good control.",
+      "image": "images/munnlegt/seat.svg"
+    },
+    {
+      "q": "Which mirrors must the driver adjust?",
+      "a": "The interior mirror and the exterior mirrors.",
+      "image": "images/munnlegt/side-mirror.jpg"
+    },
+    {
+      "q": "Why do the mirrors need adjusting?",
+      "a": "To have the best possible view of the traffic.",
+      "image": "images/munnlegt/side-mirror.jpg"
+    },
+    {
+      "q": "What should be checked regarding visibility?",
+      "a": "That nothing obstructs the driver's field of vision.",
+      "image": "images/munnlegt/side-mirror.jpg"
+    },
+    {
+      "q": "What is the role of seat belts?",
+      "a": "To keep the driver and passengers in their seats during a collision or sudden braking.",
+      "image": "images/munnlegt/seat-belt.jpg"
+    },
+    {
+      "q": "What should be checked on a seat belt?",
+      "a": "That it is intact, correctly adjusted and that the retractor works.",
+      "image": "images/munnlegt/driver-seat.jpg"
+    },
+    {
+      "q": "What is the role of airbags?",
+      "a": "To provide additional protection in a collision.",
+      "image": "images/munnlegt/steering-wheel.jpg"
+    },
+    {
+      "q": "What do you need to know about airbags?",
+      "a": "To know their location and warning light.",
+      "image": "images/munnlegt/airbag.jpg"
+    },
+    {
+      "q": "What can the airbag warning light indicate?",
+      "a": "That there is a fault in the airbag system or that the system needs attention.",
+      "image": "images/munnlegt/lamp-airbag.svg"
+    },
+    {
+      "q": "Why must luggage be secured?",
+      "a": "So that it does not move about and create danger during braking or a collision."
+    },
+    {
+      "q": "What must be checked before the luggage compartment is closed?",
+      "a": "That the luggage is securely placed and that the boot closes properly."
+    },
+    {
+      "q": "What do you need to know about the registration certificate?",
+      "a": "To read the information on the weights of the vehicle and the permitted trailer.",
+      "image": "images/munnlegt/registration-certificate.jpg"
+    },
+    {
+      "q": "What is the maximum permitted total weight of a category B vehicle according to the study material?",
+      "a": "Up to 3,500 kg.",
+      "image": "images/munnlegt/registration-certificate.jpg"
+    },
+    {
+      "q": "How many passenger seats may a vehicle in this category have besides the driver?",
+      "a": "No more than eight passenger seats besides the driver.",
+      "image": "images/munnlegt/seat.svg"
+    },
+    {
+      "q": "How heavy a trailer may be towed according to the simple rule in the study material?",
+      "a": "A trailer with a permitted total weight of up to 750 kg.",
+      "image": "images/munnlegt/trailer.svg"
+    },
+    {
+      "q": "May a trailer heavier than 750 kg be towed with a category B licence?",
+      "a": "Yes, if the combined permitted total weight of the vehicle and the trailer does not exceed 3,500 kg, according to the rule shown in the figure.",
+      "image": "images/munnlegt/trailer.svg"
+    },
+    {
+      "q": "Why should the registration certificate be checked?",
+      "a": "To check the permitted weights and whether the vehicle may tow the trailer in question.",
+      "image": "images/munnlegt/registration-certificate.jpg"
+    },
+    {
+      "q": "What does permitted total weight mean?",
+      "a": "The maximum weight of a vehicle or trailer according to its registration.",
+      "image": "images/munnlegt/registration-certificate.jpg"
+    },
+    {
+      "q": "What should be kept in mind when a trailer is hitched?",
+      "a": "That the coupling and equipment are properly secured and that the weights are within permitted limits.",
+      "image": "images/munnlegt/trailer.svg"
+    },
+    {
+      "q": "What must the driver be able to show in the test regarding a trailer?",
+      "a": "That he or she can read the relevant information in the registration certificate.",
+      "image": "images/munnlegt/registration-certificate.jpg"
+    },
+    {
+      "q": "Why is it necessary to know the weight limits?",
+      "a": "So as not to drive with an unauthorised trailer or too much weight.",
+      "image": "images/munnlegt/trailer.svg"
+    },
+    {
+      "q": "What do you need to know how to do under the bonnet?",
+      "a": "To find the main reservoirs and be able to check the oil and the washer fluid.",
+      "image": "images/munnlegt/engine-bay.jpg"
+    },
+    {
+      "q": "How is the engine oil level checked?",
+      "a": "By using the dipstick according to the instructions of the car.",
+      "image": "images/munnlegt/oil-dipstick.jpg"
+    },
+    {
+      "q": "What is engine oil?",
+      "a": "Oil that lubricates the moving parts of the engine.",
+      "image": "images/munnlegt/motor-oil.jpg"
+    },
+    {
+      "q": "What is the role of oil in the engine?",
+      "a": "To lubricate the engine and reduce friction.",
+      "image": "images/munnlegt/motor-oil.jpg"
+    },
+    {
+      "q": "Where is the washer fluid kept?",
+      "a": "In the reservoir of the windscreen washer system.",
+      "image": "images/munnlegt/washer-reservoir.jpg"
+    },
+    {
+      "q": "What is washer fluid used for?",
+      "a": "To clean the windscreen.",
+      "image": "images/munnlegt/windshield-wiper.jpg"
+    },
+    {
+      "q": "What do you need to know about fuel?",
+      "a": "To find how the fuel cap is opened and where refuelling takes place.",
+      "image": "images/munnlegt/fuel-cap.jpg"
+    },
+    {
+      "q": "Why should the oil level be monitored?",
+      "a": "To ensure that the engine has enough lubrication.",
+      "image": "images/munnlegt/oil-dipstick.jpg"
+    },
+    {
+      "q": "What should be done if the oil level is too low?",
+      "a": "Add the correct oil according to the manufacturer's instructions and check whether there is a reason for oil loss.",
+      "image": "images/munnlegt/motor-oil.jpg"
+    },
+    {
+      "q": "Why does the driver need to know how to open the bonnet?",
+      "a": "To be able to carry out simple checks and maintenance.",
+      "image": "images/munnlegt/engine-bay.jpg"
+    },
+    {
+      "q": "What should be checked on the tyres?",
+      "a": "Tread depth, tyre pressure, wear and wear limits.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "Which tread depths are mentioned in the study material?",
+      "a": "1.6 mm and 3 mm. The correct minimum depends on the applicable rules and conditions.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "Why should tyre pressure be checked?",
+      "a": "To ensure correct operation and safe driving characteristics.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "What can abnormal tyre wear indicate?",
+      "a": "That something is not right, for example the tyre pressure or the condition of the wheel equipment.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "What are the tread wear indicators?",
+      "a": "Marks that show whether the tread of the tyre has reached the wear limits.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "What is the difference between summer and winter tyres?",
+      "a": "They are designed for different weather and driving conditions.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "Which period for studded tyres is mentioned in the figure?",
+      "a": "From 1 November to 15 April.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "What should be checked on windscreen wiper blades?",
+      "a": "Wear, and whether they clean the windscreen well.",
+      "image": "images/munnlegt/wiper-blade.jpg"
+    },
+    {
+      "q": "What must you be able to find in the boot when changing a wheel?",
+      "a": "A spare wheel or appropriate spare equipment, a jack and a wheel wrench."
+    },
+    {
+      "q": "What must you be able to explain about changing a wheel?",
+      "a": "How the change is carried out and how it is ensured that conditions are safe."
+    },
+    {
+      "q": "Where is the warning triangle found?",
+      "a": "In the storage compartments of the vehicle, often in the boot.",
+      "image": "images/munnlegt/warning-triangle.jpg"
+    },
+    {
+      "q": "How far from the car should the warning triangle be placed according to the study material?",
+      "a": "About 50–100 metres from the car.",
+      "image": "images/munnlegt/warning-triangle.jpg"
+    },
+    {
+      "q": "Why is a warning triangle used?",
+      "a": "To warn other road users of a stationary vehicle or danger.",
+      "image": "images/munnlegt/warning-triangle.jpg"
+    },
+    {
+      "q": "When might hazard lights need to be used?",
+      "a": "When a vehicle unexpectedly becomes undriveable or stops in dangerous conditions.",
+      "image": "images/munnlegt/hazard.svg"
+    },
+    {
+      "q": "Give examples of situations where hazard lights may be used.",
+      "a": "In a breakdown, when changing a wheel, or when a vehicle runs out of fuel and creates danger.",
+      "image": "images/munnlegt/hazard.svg"
+    },
+    {
+      "q": "When may hazard lights be used to warn of danger on the road?",
+      "a": "For example when an accident or obstruction lies ahead that others cannot see at once.",
+      "image": "images/munnlegt/warning-triangle.jpg"
+    },
+    {
+      "q": "What do you need to know about an emergency tyre or a temporary spare wheel?",
+      "a": "To know the equipment and its limitations. Exact speed and usage rules must be confirmed for the particular tyre.",
+      "image": "images/munnlegt/tire-tread.jpg"
+    },
+    {
+      "q": "What do you need to know about changing lanes?",
+      "a": "To assess the conditions, check mirrors and blind spots, and signal.",
+      "image": "images/munnlegt/side-mirror.jpg"
+    },
+    {
+      "q": "What should be kept in mind when changing lanes across a solid line?",
+      "a": "To follow the traffic rules and respect the markings of the carriageway."
+    },
+    {
+      "q": "What do you need to know about indicators in a roundabout?",
+      "a": "To show other road users your intentions with indicators according to the rules."
+    },
+    {
+      "q": "What do you need to know about gear shifting?",
+      "a": "To know the gear shift of the vehicle and use the appropriate gear."
+    },
+    {
+      "q": "What must be done before leaving the car?",
+      "a": "Secure the car in a safe way and make sure that it is correctly stopped and left."
+    },
+    {
+      "q": "What must you be able to show regarding the windscreen wipers?",
+      "a": "To find the switches and show how they are used.",
+      "image": "images/munnlegt/windshield-wiper.jpg"
+    },
+    {
+      "q": "What must you be able to show regarding the climate controls?",
+      "a": "To adjust the direction of the air and choose between recirculated and outside air.",
+      "image": "images/munnlegt/climate.svg"
+    },
+    {
+      "q": "What is most important when a learner driver is asked to explain equipment in the car?",
+      "a": "To be able to find the equipment, say what it is for and explain how it is used.",
+      "image": "images/munnlegt/dashboard.svg"
+    }
+  ]
 }

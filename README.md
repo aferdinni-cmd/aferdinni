@@ -111,6 +111,17 @@ Rétta svarið var lesið af því hvaða orði er undirstrikað í heimildinni.
 
 Spjöldin fylgja röðinni í heimildinni; reitir sem eru merktir „xxx“ þar (óunnir) eru ekki hafðir inn. Ensk þýðing safnsins er í `cards/en/b-rettindi.json` (141 spjald í sömu röð); hún er til í `cards/en/` ásamt þýðingum allra annarra spjaldasafna.
 
+### Undirbúningur fyrir munnlegt próf
+
+`kennsluvefur/cards/munnlegt-prof.json` hefur 100 spjöld úr spurningalista fyrir munnlegt ökupróf, í þeim flokkum sem spurningarnar eru í: mælaborð og gaumljós (10), ljósabúnaður (10), kveikjulás og gangsetning (10), stýri og hemlar (10), sæti, speglar og öryggisbúnaður (10), öryggispúðar og farangur (5), eftirvagnar og þyngdir (10), vélarrými og viðhald (10), hjólbarðar og búnaður (10) og neyðarbúnaður, umferð og frágangur (15).
+
+92 spjaldanna eru með mynd:
+
+- **Ljósmyndir** (20 skrár í `images/munnlegt/`) eru af Wikimedia Commons og eru með leyfi sem krefst tilvísunar (CC BY, CC BY-SA) eða í almenningseign (CC0, Public domain). Höfundur og leyfi hverrar myndar er skráð í `images/munnlegt/heimildir.md`, sem er líka tengt frá síðunni Heimildir.
+- **Táknmyndir** (19 `.svg` skrár) eru teiknaðar fyrir vefinn: mælar, gaumljós (hemlar, olía, rafhlaða, ABS, öryggispúði, aflstýri), ljósatákn og rofar.
+
+Átta spjöld eru án myndar þar sem engin hentug mynd fannst. Enska útgáfan í `cards/en/munnlegt-prof.json` er með sömu myndir og sama fjölda.
+
 ### Umferðarmerkin
 
 Spjaldasöfnin fyrir umferðarmerkin (100–900) voru unnin sjálfvirkn úr reglugerð nr. 250/2024 um umferðarmerki og notkun þeirra á `island.is/reglugerdir/nr/0250-2024`:
