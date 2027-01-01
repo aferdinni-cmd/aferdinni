@@ -195,7 +195,31 @@ p { margin: 0 0 1em; }
   pointer-events: none;
 }
 
-.hero-inner { position: relative; max-width: 760px; }
+.hero-inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 430px);
+  align-items: center;
+  gap: 44px;
+}
+
+.hero-text { min-width: 0; }
+
+/* Myndirnar í hausnum – hægt að bæta fleiri myndum við hliðina á þessari */
+.hero-media {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 18px;
+}
+
+.hero-car {
+  display: block;
+  width: 100%;
+  max-width: 430px;
+  height: auto;
+  filter: drop-shadow(0 26px 34px rgba(0, 0, 0, .45));
+}
 
 .eyebrow {
   text-transform: uppercase;
@@ -540,6 +564,9 @@ p { margin: 0 0 1em; }
   .nav .lang-switch { align-self: flex-start; padding: 8px 16px; margin-top: 8px; }
 
   .hero { padding: 66px 0 56px; }
+  .hero-inner { grid-template-columns: 1fr; gap: 30px; }
+  .hero-media { justify-content: center; }
+  .hero-car { max-width: 380px; }
   .section { padding: 62px 0; }
   .teacher { flex-direction: column; }
   .price-table th, .price-table td { padding: 14px 16px; font-size: 15px; }
